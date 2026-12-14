@@ -110,7 +110,7 @@
     "@vitest/ui": "5.0.5",
     "autocannon": "8.0.0",
     "changelog-github-custom": "1.2.7",
-    "commitizen": "4.3.2",
+    "commitizen": "6.0.0",
     "cspell": "10.4.0",
     "cz-conventional-changelog": "3.3.0",
     "dependency-cruiser": "18.4.0",
